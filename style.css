@@ -4,7 +4,7 @@ body { background: rgb(255, 255, 255); }
     text-align: center;
     text-shadow: 10px 10px 20px rgb(43, 43, 43)
 }
-#h1{
+#heading1{
     text-align: center;
 }
 #login{
@@ -24,6 +24,14 @@ cursor: pointer;
 #button:hover{
     background-color: #0056b3;
 
+}
+#emp1{
+    margin-left: 5%;
+    margin-top: 10%;
+    border: 2px solid;
+    padding: 10px;
+    width: 12em;
+    box-shadow: 5px 5px 10px ;
 }
 .info{
     text-align: center;
